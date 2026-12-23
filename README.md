@@ -25,7 +25,7 @@ DarkerLab 不是私服，也不是独立游戏。它把原版客户端复制成�
 |---|---|
 | 应用版本 | `0.6.8`（`src/build/config/software.json`） |
 | 游戏 build | `0.18.163.11282`（Steam buildid `27467178`，update `2026121711`，2026-12-17；`src/mod/adapt/game.json` 的 `active`） |
-| 正式包 | `release/冒险者营地v0.6.8.exe`，121452613 bytes，SHA256 `6704a11bdfd6429908664b0b80d06a4c358d98e9408406da0ed440a57ea0b2c8`（本地构建产物，未提交） |
+| 正式包 | 由 `src/build/build.ps1` 构建生成 `release/冒险者营地v0.6.8.exe`，以 `release/manifest.json` 为准；干净仓库自动准备工具链后的验证产物为 121,452,540 字节、SHA256 `6d8f32133fe35dae9fc3f659c8c594726a4a6cbf05f0b681086cf9def8995d4b`（不随仓库提交） |
 | 训练副本 | 安装/修复从原版游戏目录复制生成（默认取原版路径加 `-NoAC`，也可指定目标目录） |
 | 顶层目录 | `src/`（生产代码与构建）、`mods/`（外置模组目录）、`docs/`、`release/` |
 | 训练方式 | 训练营：原版 Tutorial authority，无本地服务与独立地牢服务器；单机模式（可选）：本地 C++ `SoloService`（127.0.0.1 TCP 29122 / HTTP 30000）+ SQLite，仍无独立地牢服务器 |
