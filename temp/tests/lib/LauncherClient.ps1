@@ -1,6 +1,17 @@
 # Launcher named-pipe control client and lifecycle helpers.
 
-$script:DLLauncherPipeName = 'DarkerLabLauncher-b83630081c75784509a9c39b'
+function Get-DLLauncherPipeName {
+    $root = if ($script:DLTestEnv -and $script:DLTestEnv.RepoRoot) { [string]$script:DLTestEnv.RepoRoot } else { '' }
+    if ([string]::IsNullOrWhiteSpace($root)) { throw 'launcher test repository root is not resolved' }
+    $normalized = $root.Replace('\', '/').TrimEnd('/').ToLowerInvariant()
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try {
+        $hash = ([BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($normalized)))).Replace('-', '').ToLowerInvariant()
+    } finally {
+        $sha.Dispose()
+    }
+    return 'DarkerLabLauncher-' + $hash.Substring(0, 24)
+}
 
 if (-not ('DarkerLab.Testing.SnapshotFilter' -as [type])) {
     Add-Type -TypeDefinition @'
@@ -190,7 +201,7 @@ function Invoke-DLLauncherCallRaw {
     )
     $request = @{ method = $Method; params = $Params } | ConvertTo-Json -Depth 40 -Compress
     $bytes = [Text.Encoding]::UTF8.GetBytes($request)
-    $client = [IO.Pipes.NamedPipeClientStream]::new('.', $script:DLLauncherPipeName, [IO.Pipes.PipeDirection]::InOut)
+    $client = [IO.Pipes.NamedPipeClientStream]::new('.', (Get-DLLauncherPipeName), [IO.Pipes.PipeDirection]::InOut)
     try {
         $client.Connect(5000)
         $client.Write($bytes, 0, $bytes.Length)

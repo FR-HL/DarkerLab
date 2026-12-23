@@ -60,6 +60,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File src/build/build.ps1
 
 构建成功后在 `release/` 生成 `冒险者营地v<版本>.exe`。只检查源码配置或只编启动器时，可用 `-TestOnly` / `-LauncherTestsOnly`。运行训练营和单机模式仍需要用户自己拥有并安装正版游戏；扫描游戏包生成新版本 catalog 时，由用户在本机设置 `DARKERLAB_AES_KEY` 环境变量。
 
+干净仓库验证记录（2026-12-23）：未设置 `DARKERLAB_GAME_PATH`、`QT_ROOT`、`DOTNET_ROOT` 直接执行完整构建通过，自动下载并校验 .NET SDK 10.0.400 与 Qt 6.8.3，生成 `121,452,540` 字节、SHA256 `6d8f32133fe35dae9fc3f659c8c594726a4a6cbf05f0b681086cf9def8995d4b` 的发布包；真实界面完成免责声明、安装检查、启动训练营、连接、停止和关闭验证；固定测试 `temp/tests/run.ps1 -Suite all -RunId clean-open-all2` 为 81/81 通过。`windeployqt` 的 Qt 翻译目录警告不影响当前 WebView2 中文界面；`temp/verify.ps1 -SkipRuntime` 静态检查通过。
+
 ## 安装与首次启动
 
 1. 关闭游戏本体、Steam、Tavern、铁锤端以及会占用游戏文件或本地端口的代理、VPN、加速器（单机模式需占用本地 29122/30000 端口）。
