@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "build": "0.18.163.11282",
+  "classes": [
+    { "id": 1, "name": "Wizard", "key": "Id_PlayerCharacter_Wizard" },
+    { "id": 2, "name": "Rogue", "key": "Id_PlayerCharacter_Rogue" },
+    { "id": 3, "name": "Ranger", "key": "Id_PlayerCharacter_Ranger" },
+    { "id": 4, "name": "Fighter", "key": "Id_PlayerCharacter_Fighter" },
+    { "id": 5, "name": "Cleric", "key": "Id_PlayerCharacter_Cleric" },
+    { "id": 6, "name": "Barbarian", "key": "Id_PlayerCharacter_Barbarian" },
+    { "id": 7, "name": "Bard", "key": "Id_PlayerCharacter_Bard" },
+    { "id": 8, "name": "Warlock", "key": "Id_PlayerCharacter_Warlock" },
+    { "id": 9, "name": "Druid", "key": "Id_PlayerCharacter_Druid" },
+    { "id": 10, "name": "Sorcerer", "key": "Id_PlayerCharacter_Sorcerer" }
+  ],
+  "extraClasses": [
+    { "id": "Id_PlayerCharacter_Summoner", "key": "DesignDataPlayerCharacter:Id_PlayerCharacter_Summoner", "enabled": 0 }
+  ],
+  "defaults": {
+    "classId": 4,
+    "map": "crypt-vault",
+    "difficulty": "normal"
+  },
+  "trainingHost": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/Arena/Arena_Crypt_Vault_P",
+  "trainingDefaultRoom": "Id_DungeonModule_Crypt_DarkRitualRoom_01",
+  "bossNames": [
+    "SkeletonWarlord", "Lich", "GhostKing", "CaveTroll", "MagmaWyvern", "Banshee", "CentaurDemon",
+    "AncientStingray", "Bladehand", "Cyclops", "DemonOverseer", "FireColossus", "FrostWyvern", "SpectralKnight"
+  ],
+  "paths": {
+    "generatedRoot": "/Game/DungeonCrawler/Data/Generated/V2/",
+    "monsterRoot": "/Game/DungeonCrawler/Data/Generated/V2/Monster/Monster/",
+    "itemRoot": "/Game/DungeonCrawler/Data/Generated/V2/Item/Item/",
+    "itemPropertyRoot": "/Game/DungeonCrawler/Data/Generated/V2/ItemProperty/ItemProperty/",
+    "playerCharacterBase": "/Game/DungeonCrawler/Data/Generated/V2/PlayerCharacter/PlayerCharacter/",
+    "legacyPlayerCharacterBase": "/Game/DungeonCrawler/Data/Generated/DT_PlayerCharacter/PlayerCharacter/",
+    "playerDungeon": "/Game/DungeonCrawler/Characters/Player/BP_PlayerCharacterDungeon.BP_PlayerCharacterDungeon_C",
+    "playerCharacter": "/Game/DungeonCrawler/Characters/Player/BP_PlayerCharacter.BP_PlayerCharacter_C",
+    "playerPreInit": "/Game/DungeonCrawler/Characters/Player/BP_PlayerCharacter.BP_PlayerCharacter_C:ReceivePreInitializeComponents",
+    "tutorialGameMode": "/Game/DungeonCrawler/Core/Game/BP_GameModeTutorial.BP_GameModeTutorial_C",
+    "tutorialGameModeClass": "BP_GameModeTutorial_C",
+    "dungeonPawnClass": "BP_PlayerCharacterDungeon_C",
+    "dungeonExit": "/Game/DungeonCrawler/Props/Common/Trigger/DungeonExit/BP_DungeonExitBase.BP_DungeonExitBase_C:OnExit",
+    "lobbyMap": "/Game/DungeonCrawler/Maps/Lobby_P",
+    "trainingMagmaBossLevel": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Firedeep/MagmaFalls/Firedeep_MagmaFalls_BossTest_D",
+    "trainingMagmaRoom": "Id_DungeonModule_Firedeep_MagmaFalls"
+  }
+}

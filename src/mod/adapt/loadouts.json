@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "loadouts": [
+    {
+      "nameZh": "战士 · 神器套",
+      "nameEn": "Warrior · Artifact set",
+      "classNameZh": "战士",
+      "classNameEn": "Warrior",
+      "classId": "Id_PlayerCharacter_Fighter",
+      "primary": "Strength",
+      "gear": ["Id_Item_Falchion_8001", "Id_Item_HeaterShield_8001", "Id_Item_CrusaderHelm_7001", "Id_Item_FineCuirass_8001", "Id_Item_HeavyGauntlet_7001", "Id_Item_PlatePants_7001", "Id_Item_PlateBoots_7001", "Id_Item_OxPendant_7001", "Id_Item_WatchmanCloak_7001", "Id_Item_WhiteSash_1001", "Id_Item_RingOfCourage_7001", "Id_Item_RingOfVitality_7001"]
+    },
+    {
+      "nameZh": "盗贼 · 神器套",
+      "nameEn": "Rogue · Artifact set",
+      "classNameZh": "盗贼",
+      "classNameEn": "Rogue",
+      "classId": "Id_PlayerCharacter_Rogue",
+      "primary": "Dexterity",
+      "gear": ["Id_Item_RondelDagger_8001", "Id_Item_StilettoDagger_8001", "Id_Item_ShadowMask_7001", "Id_Item_MarauderOutfit_7001", "Id_Item_ProwlerGloves_7001", "Id_Item_DarkLeatherLeggings_7001", "Id_Item_LightfootBoots_7001", "Id_Item_RatPendant_7001", "Id_Item_MercurialCloak_7001", "Id_Item_WhiteSash_1001", "Id_Item_RingOfFinesse_7001", "Id_Item_RingOfQuickness_7001"]
+    },
+    {
+      "nameZh": "游侠 · 神器套",
+      "nameEn": "Ranger · Artifact set",
+      "classNameZh": "游侠",
+      "classNameEn": "Ranger",
+      "classId": "Id_PlayerCharacter_Ranger",
+      "primary": "Agility",
+      "gear": ["Id_Item_Longbow_8001", "", "Id_Item_RangerHood_7001", "Id_Item_WandererAttire_7001", "Id_Item_LeatherGloves_7001", "Id_Item_LeatherChausses_7001", "Id_Item_ForestBoots_7001", "Id_Item_WindLocket_7001", "Id_Item_VigilantCloak_7001", "Id_Item_WhiteSash_1001", "Id_Item_RingOfQuickness_7001", "Id_Item_RingOfFinesse_7001"]
+    },
+    {
+      "nameZh": "法师 · 神器套",
+      "nameEn": "Wizard · Artifact set",
+      "classNameZh": "魔法师",
+      "classNameEn": "Wizard",
+      "classId": "Id_PlayerCharacter_Wizard",
+      "primary": "Knowledge",
+      "gear": ["Id_Item_WizardStaff_8001", "", "Id_Item_ArcaneHood_7001", "Id_Item_ArcaneGarb_7001", "Id_Item_ArcaneGloves_7001", "Id_Item_ClothPants_7001", "Id_Item_WizardShoes_7001", "Id_Item_OwlPendant_7001", "Id_Item_MercurialCloak_7001", "Id_Item_WhiteSash_1001", "Id_Item_RingOfWisdom_7001", "Id_Item_RingOfResolve_7001"]
+    },
+    {
+      "nameZh": "牧师 · 神器套",
+      "nameEn": "Cleric · Artifact set",
+      "classNameZh": "牧师",
+      "classNameEn": "Cleric",
+      "classId": "Id_PlayerCharacter_Cleric",
+      "primary": "Will",
+      "gear": ["Id_Item_MorningStar_8001", "Id_Item_RoundShield_8001", "Id_Item_RegalMitre_7001", "Id_Item_LightCassock_7001", "Id_Item_LightGauntlets_7001", "Id_Item_PlatePants_7001", "Id_Item_PlateBoots_7001", "Id_Item_PhoenixChoker_7001", "Id_Item_RadiantCloak_7001", "Id_Item_WhiteSash_1001", "Id_Item_RingOfWisdom_7001", "Id_Item_RingOfResolve_7001"]
+    },
+    {
+      "nameZh": "野蛮人 · 神器套",
+      "nameEn": "Barbarian · Artifact set",
+      "classNameZh": "野蛮人",
+      "classNameEn": "Barbarian",
+      "classId": "Id_PlayerCharacter_Barbarian",
+      "primary": "Strength",
+      "gear": ["Id_Item_FellingAxe_8001", "", "Id_Item_BarbutaHelm_7001", "Id_Item_GrandBrigandine_7001", "Id_Item_ReinforcedGloves_7001", "Id_Item_HeavyLeatherLeggings_7001", "Id_Item_HeavyBoots_7001", "Id_Item_BearPendant_7001", "Id_Item_WatchmanCloak_7001", "Id_Item_WhiteSash_1001", "Id_Item_RingOfCourage_7001", "Id_Item_RingOfVitality_7001"]
+    },
+    {
+      "nameZh": "吟游诗人 · 神器套",
+      "nameEn": "Bard · Artifact set",
+      "classNameZh": "吟游诗人",
+      "classNameEn": "Bard",
+      "classId": "Id_PlayerCharacter_Bard",
+      "primary": "Resourcefulness",
+      "gear": ["Id_Item_Rapier_8001", "Id_Item_Buckler_8001", "Id_Item_FeatheredHat_7001", "Id_Item_TroubadourOutfit_7001", "Id_Item_GlovesOfUtility_7001", "Id_Item_BardicPants_7001", "Id_Item_DashingBoots_7001", "Id_Item_FoxPendant_7001", "Id_Item_SplendidCloak_7001", "Id_Item_WhiteSash_1001", "Id_Item_RingOfFinesse_7001", "Id_Item_RingOfQuickness_7001"]
+    },
+    {
+      "nameZh": "邪术士 · 神器套",
+      "nameEn": "Warlock · Artifact set",
+      "classNameZh": "邪术士",
+      "classNameEn": "Warlock",
+      "classId": "Id_PlayerCharacter_Warlock",
+      "primary": "Knowledge",
+      "gear": ["Id_Item_Spellbook_8001", "", "Id_Item_OccultistHood_7001", "Id_Item_OccultistRobe_7001", "Id_Item_BloodwovenGloves_7001", "Id_Item_OccultistPants_7001", "Id_Item_OccultistBoots_7001", "Id_Item_SoulTorq_7001", "Id_Item_RadiantCloak_7001", "Id_Item_WhiteSash_1001", "Id_Item_RingOfWisdom_7001", "Id_Item_RingOfResolve_7001"]
+    },
+    {
+      "nameZh": "德鲁伊 · 神器套",
+      "nameEn": "Druid · Artifact set",
+      "classNameZh": "德鲁伊",
+      "classNameEn": "Druid",
+      "classId": "Id_PlayerCharacter_Druid",
+      "primary": "Will",
+      "gear": ["Id_Item_Quarterstaff_8001", "", "Id_Item_DryadMask_7001", "Id_Item_DarkgroveRobe_7001", "Id_Item_ElkwoodGloves_7001", "Id_Item_LeatherLeggings_7001", "Id_Item_DarkleafBoots_7001", "Id_Item_BearPendant_7001", "Id_Item_AdventurerCloak_7001", "Id_Item_WhiteSash_1001", "Id_Item_RingOfResolve_7001", "Id_Item_RingOfVitality_7001"]
+    },
+    {
+      "nameZh": "巫师 · 神器套",
+      "nameEn": "Sorcerer · Artifact set",
+      "classNameZh": "巫师",
+      "classNameEn": "Sorcerer",
+      "classId": "Id_PlayerCharacter_Sorcerer",
+      "primary": "Knowledge",
+      "gear": ["Id_Item_CrystalSword_8001", "Id_Item_CrystalBall_8001", "Id_Item_CeremonialHeaddress_7001", "Id_Item_OracleRobe_7001", "Id_Item_ArcaneGloves_7001", "Id_Item_ClothPants_7001", "Id_Item_WizardShoes_7001", "Id_Item_PhoenixChoker_7001", "Id_Item_MercurialCloak_7001", "Id_Item_WhiteSash_1001", "Id_Item_RingOfWisdom_7001", "Id_Item_RingOfResolve_7001"]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "build": "0.18.163.11282",
+  "gameMode": "/Game/DungeonCrawler/Core/Game/BP_GameModeTutorial.BP_GameModeTutorial_C",
+  "login": "/Game/DungeonCrawler/Maps/Login_P",
+  "characterSelect": "/Game/DungeonCrawler/Maps/CharacterSelect_P",
+  "lobby": "/Game/DungeonCrawler/Maps/Lobby_P",
+  "lobbyGameMode": "/Game/DungeonCrawler/Core/Game/BP_GameModeLobby.BP_GameModeLobby_C",
+  "protocol": {
+    "rotationEntries": ["Crypt", "GoblinCave", "Ruins", "IceCavern", "IceAbyss", "Inferno", "ShipGraveyard", "Firedeep"],
+    "highRollerTokens": ["HighRoller", "_HR_"],
+    "dungeonIdPrefix": "Id_Dungeon_Random",
+    "soloSuffix": { "normal": "_N_Solo", "highroller": "_HR_Solo" },
+    "contentIdPrefix": "Id.Dungeon.",
+    "tierSuffix": { "normal": "Normal", "highroller": "HighRoller" }
+  },
+  "order": [
+    "crypt-vault",
+    "goblin-pit",
+    "ice-bridge",
+    "ship-graveyard"
+  ],
+  "maps": {
+    "crypt-vault": {
+      "name": "遗忘城堡",
+      "tag": "Crypts",
+      "protocolTags": ["Crypts", "Crypt", "ForgottenCastle", "Ruins"],
+      "slot": "TheForgottenCastle",
+      "path": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/Ruins_5x5_HR_R_P",
+      "highRollerPath": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/Ruins_5x5_HR_R_P"
+    },
+    "goblin-pit": {
+      "name": "哥布林洞穴",
+      "tag": "Goblin",
+      "protocolTags": ["Goblin"],
+      "slot": "TheGoblinCaves",
+      "path": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/GoblinCave_5x5_HR_R_P",
+      "highRollerPath": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/GoblinCave_5x5_HR_R_P"
+    },
+    "ice-bridge": {
+      "name": "冰雪洞穴",
+      "tag": "IceCavern",
+      "protocolTags": ["IceCavern"],
+      "slot": "TheFrostMountain",
+      "path": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/IceCavern_5x5_HR_R_P",
+      "highRollerPath": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/IceCavern_5x5_HR_R_P"
+    },
+    "ship-graveyard": {
+      "name": "沉船墓地",
+      "tag": "ShipGraveyard",
+      "protocolTags": ["ShipGraveyard"],
+      "slot": "TheBlueMaelstrom",
+      "path": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/ShipGraveyard_7x7_01_HR_P",
+      "highRollerPath": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/ShipGraveyard_7x7_01_HR_P"
+    }
+  },
+  "difficultyEntries": [
+    {
+      "map": "crypt-vault",
+      "difficulty": "normal",
+      "id": "Id_Dungeon_RandomRuins_N_Solo",
+      "level": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/Ruins_5x5_HR_R_P",
+      "floor": 1,
+      "grade": 2021,
+      "gameType": 3
+    },
+    {
+      "map": "crypt-vault",
+      "difficulty": "highroller",
+      "id": "Id_Dungeon_RandomRuins_HR_Solo",
+      "level": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/Ruins_5x5_HR_R_P",
+      "floor": 1,
+      "grade": 3021,
+      "gameType": 5
+    },
+    {
+      "map": "goblin-pit",
+      "difficulty": "normal",
+      "id": "Id_Dungeon_RandomGoblinCave_N_Solo",
+      "level": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/GoblinCave_5x5_HR_R_P",
+      "floor": 1,
+      "grade": 2001,
+      "gameType": 3
+    },
+    {
+      "map": "goblin-pit",
+      "difficulty": "highroller",
+      "id": "Id_Dungeon_RandomGoblinCave_HR_Solo",
+      "level": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/GoblinCave_5x5_HR_R_P",
+      "floor": 1,
+      "grade": 3001,
+      "gameType": 5
+    },
+    {
+      "map": "ice-bridge",
+      "difficulty": "normal",
+      "id": "Id_Dungeon_RandomIceCavern_N_Solo",
+      "level": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/IceCavern_5x5_HR_R_P",
+      "floor": 1,
+      "grade": 2011,
+      "gameType": 3
+    },
+    {
+      "map": "ice-bridge",
+      "difficulty": "highroller",
+      "id": "Id_Dungeon_RandomIceCavern_HR_Solo",
+      "level": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/IceCavern_5x5_HR_R_P",
+      "floor": 1,
+      "grade": 3011,
+      "gameType": 5
+    },
+    {
+      "map": "ship-graveyard",
+      "difficulty": "normal",
+      "id": "Id_Dungeon_RandomShipGraveyard_N_Solo",
+      "level": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/ShipGraveyard_7x7_01_HR_P",
+      "floor": 1,
+      "grade": 2031,
+      "gameType": 3
+    },
+    {
+      "map": "ship-graveyard",
+      "difficulty": "highroller",
+      "id": "Id_Dungeon_RandomShipGraveyard_HR_Solo",
+      "level": "/Game/DungeonCrawler/Maps/Dungeon/Layouts/ShipGraveyard_7x7_01_HR_P",
+      "floor": 1,
+      "grade": 3031,
+      "gameType": 5
+    }
+  ],
+  "mapPathsVerified": "2026-12-21 0.18.163.11282 package path index check"
+}

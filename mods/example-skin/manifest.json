@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "example-skin",
+  "name": "示例：皮肤",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "main.lua",
+  "enabled": true,
+  "gameVersion": "*",
+  "dependencies": [],
+  "assets": "assets",
+  "description": "声明式模板：登记哥布林皮肤条目，不含自动换肤逻辑。",
+  "author": "DarkerLab"
+}

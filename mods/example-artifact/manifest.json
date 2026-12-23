@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "example-artifact",
+  "name": "示例：神器与遗物",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "main.lua",
+  "enabled": true,
+  "gameVersion": "*",
+  "dependencies": [],
+  "assets": "assets",
+  "description": "声明式模板：登记雷剑璨光神器与遗物祭台元数据，不含自动解封、结算或发放。",
+  "author": "DarkerLab"
+}

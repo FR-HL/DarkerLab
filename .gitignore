@@ -1,0 +1,42 @@
+
+# Local extracted reference data (never committed)
+/vanilla/
+/non_vanilla/
+/backup/
+/runtime/
+/user/
+/saves/
+/loadouts.json
+
+# Local launcher settings and payload state
+/config.json
+/config.json.before-training
+/.payload
+/manifest.json
+/payload-feed.json
+/DarkerLab*.exe
+/dist/
+/release/
+
+# Temporary build, scan and debug output
+/temp/*
+!/temp/lua/
+/temp/lua/*
+!/temp/lua/adapt_contract_test.lua
+!/temp/tests/
+!/temp/tests/**
+/runs/
+/city.obj
+/city_utf16.obj
+/src/build/cache/
+/src/build/output/
+/src/build/tmp/
+/src/build/catalog/path-index/bin/
+/src/build/catalog/path-index/obj/
+/src/build/config/*.bak-mapping
+
+# Local editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

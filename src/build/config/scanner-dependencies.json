@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "parserFiles": [
+    {
+      "bytes": 60416,
+      "sha256": "797ef7c1be7cd5c559e6558b47c94db5fe092deb778c878771cba51a3a6d33a3",
+      "name": "Blake3.dll"
+    },
+    {
+      "bytes": 4924576,
+      "sha256": "e5eeaf6d263c493619982fd3638e6135077311d08c961e1fe128f9107d29ebc6",
+      "name": "BouncyCastle.Cryptography.dll"
+    },
+    {
+      "bytes": 38912,
+      "sha256": "d35e7276546583a28b8cf0866f4bbba7590c8836e4951e49718bb8bcca344641",
+      "name": "CUE4Parse-Natives.dll"
+    },
+    {
+      "bytes": 4153344,
+      "sha256": "ba9d6043227d94323b9e2fcd1ed663a32e2ef615e890092284a3074611f7b13d",
+      "name": "CUE4Parse.dll"
+    },
+    {
+      "bytes": 153928,
+      "sha256": "196607c6d4d704b5ee95c80f8e3cd799595b7d8a08108701894c211b138d2839",
+      "name": "CommunityToolkit.HighPerformance.dll"
+    },
+    {
+      "bytes": 128512,
+      "sha256": "3c0240d67a3daef47ca007b7920a81edb40ac97f01f64cc5e96b45e4e8ba7fee",
+      "name": "FixedMathSharp.dll"
+    },
+    {
+      "bytes": 906240,
+      "sha256": "5fd28433bee00c92c73763ee2ea310142197dabd86f762639e9ac04ed58168ac",
+      "name": "Fmod5Sharp.dll"
+    },
+    {
+      "bytes": 28672,
+      "sha256": "92810aca50dc68d9e79361aeb96fb72e5f80104a147af39625c2bc5d0ff69d68",
+      "name": "GenericReader.dll"
+    },
+    {
+      "bytes": 11264,
+      "sha256": "13b459a9725bf3ae42b26836613221468458952bf59f848b809c03ed60247fb1",
+      "name": "IndexRange.dll"
+    },
+    {
+      "bytes": 84992,
+      "sha256": "b146cf3c769000cd5e4458cfed5da3c0e838b7b2da6dbe6dad458cd5a0e3ce41",
+      "name": "K4os.Compression.LZ4.Streams.dll"
+    },
+    {
+      "bytes": 70656,
+      "sha256": "e282aadc2353b864fe95cd5fb525a1a093d99a30a5bf2530b7ab831d56179816",
+      "name": "K4os.Compression.LZ4.dll"
+    },
+    {
+      "bytes": 13312,
+      "sha256": "19d73fa58c1f6c12c61f30eaad91881bd06f50caf4b462b061bc1b45d0a577cd",
+      "name": "K4os.Hash.xxHash.dll"
+    },
+    {
+      "bytes": 210432,
+      "sha256": "6dc7785eea92dc72b9ea4d9d9b08c585ce87c11ec6b8388d00a179af694cf6be",
+      "name": "MemoryPack.Core.dll"
+    },
+    {
+      "bytes": 16136,
+      "sha256": "5dc45835016455f5b9be4101ff5726c4516e0c8fe2797a919f157d2121295656",
+      "name": "Microsoft.Bcl.Memory.dll"
+    },
+    {
+      "bytes": 187904,
+      "sha256": "fcf493fc47a2f478a65303886b975fbdbf714cbb1f2d79f7fce97e4bb16b01a8",
+      "name": "NAudio.Core.dll"
+    },
+    {
+      "bytes": 723368,
+      "sha256": "a28c251dfe36d881e9e2462e171441b8b0ec156fe3f452602c9149b1b9efe05b",
+      "name": "Newtonsoft.Json.dll"
+    },
+    {
+      "bytes": 46080,
+      "sha256": "2b45e1e594855cefbc707f9f4517a09263b6cb17b1062012c56d1666750e3f22",
+      "name": "OffiUtils.dll"
+    },
+    {
+      "bytes": 895488,
+      "sha256": "5c3c602bed65fa22915d4d56fe62c3ed584dfaf48fd2c31b49519ed211f77ff1",
+      "name": "OggVorbisEncoder.dll"
+    },
+    {
+      "bytes": 9728,
+      "sha256": "0a1eb8b3fd2247f7b958e437585fafaf907514d6041e58ecb58068eaa2e76f7c",
+      "name": "Oodle.NET.dll"
+    },
+    {
+      "bytes": 59904,
+      "sha256": "c4885b763cfd4f5dc28ac663346f7efb0cc8d9229ca4c97ea3b76f87ea2d7091",
+      "name": "OodleSharp.dll"
+    },
+    {
+      "bytes": 38400,
+      "sha256": "dc88002ddd9f5fd0ffec9a6568ef89954671f60f2c9161593ee78932538c1e3e",
+      "name": "Serilog.Sinks.Console.dll"
+    },
+    {
+      "bytes": 162304,
+      "sha256": "e6b551a75ff7fff20dd0024670d5c42dfb74afa16d54aa0201106dea400a9505",
+      "name": "Serilog.dll"
+    },
+    {
+      "bytes": 56832,
+      "sha256": "976dcd9850b04cae4c4980dd47d58758535f00df6b5ab5cb4fb416eb2c93b788",
+      "name": "SevenZip.dll"
+    },
+    {
+      "bytes": 8192,
+      "sha256": "2f8928637fdf06b3ce7b6b72ee12a7cb29508c5e0ef4aba8125d046b21be0796",
+      "name": "SubstreamSharp.dll"
+    },
+    {
+      "bytes": 56144,
+      "sha256": "adc3a72a52dbfad6f171f9db3a702cb6a8e619f06393454d3a2031c299ce540b",
+      "name": "System.IO.Hashing.dll"
+    },
+    {
+      "bytes": 517928,
+      "sha256": "2a482195cd58352fc844b3f45628e7c4056187ebe2753e64ec53795abff3b9ea",
+      "name": "System.Numerics.Tensors.dll"
+    },
+    {
+      "bytes": 40448,
+      "sha256": "79ef7a5b840cb0b337fe195746c08121dbc5e0c7862596ad44ad3d46137475ce",
+      "name": "UE4Config.dll"
+    },
+    {
+      "bytes": 258232,
+      "sha256": "e32c17ed422f5e6419050fe4bb43f752ed11c8a7796c45f693865237d8a200a3",
+      "name": "VGAudio.dll"
+    },
+    {
+      "bytes": 12800,
+      "sha256": "f1746ed5806fe466af60938dfe7543ea524716816575fbb6a22d83cc0fc38673",
+      "name": "Zlib-ng.NET.dll"
+    },
+    {
+      "bytes": 396800,
+      "sha256": "b285bb9f59928becb8e048bf2a75e872f6555f8773d7b72386a9f77f447f425c",
+      "name": "ZstdSharp.dll"
+    },
+    {
+      "bytes": 582656,
+      "sha256": "19452ae1abae65e1305d3818354d4fae7b1200294322f0d9c6d5ddeb7bd9f978",
+      "name": "oo2core_9_win64.dll"
+    },
+    {
+      "bytes": 1413120,
+      "sha256": "a8b0d31162704eb0c363c60a95b38976f38e4169f9f3f1f6c688e6c4401200d7",
+      "name": "CUE4Parse-Conversion.dll"
+    },
+    {
+      "bytes": 175616,
+      "sha256": "d21409e8e4ae1b8c0a9f66ca172a710d5f460833f0051102d19549c4d7d09e80",
+      "name": "AssetRipper.TextureDecoder.dll"
+    },
+    {
+      "bytes": 437808,
+      "sha256": "17ee1284313749f73a5cf5f309318d831741a8d6d397c998c5fc6485843c28bb",
+      "name": "SkiaSharp.dll"
+    },
+    {
+      "bytes": 9414216,
+      "sha256": "9a0d95e8caaa852c70d085af6a40a744242172ad9ea3fd6bc7599875a8a1dbcd",
+      "name": "libSkiaSharp.dll"
+    }
+  ],
+  "mapping": {
+    "name": "0.18.163.11282.usmap",
+    "sha256": "d8dac7c03e254a76dd882efe43364ac06ca477fddccd62ab3923cd7d1e63ebce",
+    "bytes": 3081356
+  }
+}

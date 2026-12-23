@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "example-religion",
+  "name": "示例：宗教与祭坛",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "main.lua",
+  "enabled": true,
+  "gameVersion": "*",
+  "dependencies": [],
+  "assets": "assets",
+  "description": "声明式模板：登记晨曦护符与神祇/祭坛/祝福元数据，不含自动供奉结算。",
+  "author": "DarkerLab"
+}

@@ -1,0 +1,22 @@
+name: build-check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  launcher-tests:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache provisioned toolchain
+        uses: actions/cache@v4
+        with:
+          path: |
+            src/build/cache/qt
+            src/build/cache/toolchain/downloads
+          key: darkerlab-toolchain-qt683-wv2431435-dotnet100400-v1
+      - name: Provision toolchain and run launcher tests
+        shell: pwsh
+        run: ./src/build/build.ps1 -LauncherTestsOnly

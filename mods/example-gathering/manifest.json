@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "example-gathering",
+  "name": "示例：采集与场景交互",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "main.lua",
+  "enabled": true,
+  "gameVersion": "*",
+  "dependencies": [],
+  "assets": "assets",
+  "description": "声明式模板：登记血根草与种植、矿脉、采集节点元数据，不含自动采集或再生循环。",
+  "author": "DarkerLab"
+}

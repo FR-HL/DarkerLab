@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "example-fishing",
+  "name": "示例：钓鱼",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "main.lua",
+  "enabled": true,
+  "gameVersion": "*",
+  "dependencies": [],
+  "assets": "assets",
+  "description": "声明式模板：登记银鳞鲱鱼与钓鱼竿/鱼饵元数据，不含自动计时或物品发放。",
+  "author": "DarkerLab"
+}

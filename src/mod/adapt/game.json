@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "gameExe": "DungeonCrawler/Binaries/Win64/DungeonCrawler.exe",
+  "active": {
+    "gameVersion": "0.18.163.11282",
+    "sourceProfileId": "dad-0.18.163.11282-2106e101-source",
+    "finalProfileId": "dad-0.18.163.11282-103182c9"
+  },
+  "profiles": [
+    {
+      "id": "dad-0.18.163.11282-2106e101-source",
+      "status": "supported",
+      "gameVersion": "0.18.163.11282",
+      "gameExeSha256": "2106e101f3d01cad0d941371bbf648e58419c94185a1bd3f7b0d5e6e3cf9eaaa",
+      "gameExeBytes": 275902952,
+      "catalogBuild": "0.18.163.11282",
+      "catalogProfile": "0.18.163.11282",
+      "uiCatalogBuild": "0.18.163.11282",
+      "uiCatalogProfile": "0.18.163.11282",
+      "steamAppId": "2016590",
+      "engine": "UE5.8",
+      "compatibility": "Steam source 0.18.163.11282 (Steam buildid 27467178, update 2026121711, 2026-12-17). Training/IronShield patch offsets, native RVAs and UE4SS signature relocated statically; scanner mapping regenerated from this build; final profile patch chain verified 2026-12-21.",
+      "runtimeVariant": "steam-source",
+      "trainingPatch": {
+        "fileOffset": "0x669d556",
+        "beforeSha256": "2106e101f3d01cad0d941371bbf648e58419c94185a1bd3f7b0d5e6e3cf9eaaa",
+        "afterSha256": "d84b0b2ae8bb6813f9138459e8a6afd74c47d307a554e2e44ff0ffff5512c4ee",
+        "beforeBytes": "49 8b cd e8 12 8b d6 ff",
+        "afterBytes": "45 33 e4 e9 ff 00 00 00"
+      },
+      "ironShieldPatch": {
+        "fileOffset": "0x12075a0",
+        "beforeSha256": "d84b0b2ae8bb6813f9138459e8a6afd74c47d307a554e2e44ff0ffff5512c4ee",
+        "afterSha256": "103182c9894d276b0a2febf0ebd4fa61561bfccb69ad66d3965e44ccbeaa5df7",
+        "beforeBytes": "48 83 ec",
+        "afterBytes": "33 c0 c3"
+      },
+      "ue4ss": {
+        "package": "UE4SS_v3.0.1-1196-g236adf26.zip",
+        "git": "1ceefac8",
+        "staticConstructObjectSignature": "33 c0 c3 cc cc cc cc cc cc cc cc cc cc cc cc cc b8 00 00 00 20 c3 cc cc",
+        "staticConstructObjectMatchRva": "0x14c4fe0",
+        "staticConstructObjectMatchFileOffset": "0x14c45e0",
+        "staticConstructObjectUniquePatternBytes": 24,
+        "source": "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS.dll"
+      },
+      "integrityFiles": [],
+      "native": {
+        "gameInfoGetterRva": "0x692a4d0",
+        "gameInfoGetterBytes": "48 8d 81 90 01 00 00 c3",
+        "gameInfoFieldOffset": "0x700",
+        "monsterInitializeRva": "0x67dd910",
+        "monsterAiStartRva": "0x67ccbe0",
+        "playerClassGetterRva": "0x90c9775",
+        "spatialAudioGroupRva": "0xa58e0e0",
+        "spatialAudioMatchRva": "0xa58e110",
+        "spatialAudioResolveRva": "0xa5a0ec0"
+      },
+      "verified": [
+        "2026-12-21 static: Steam 0.18.163.11282 EXE 275902952 bytes (PE FileVersion 0.18.163.11282, UpdateVersion.dat 2026121711, Steam buildid 27467178); source SHA256 2106e101; training patch at file offset 0x669d556 (49 8b cd e8 12 8b d6 ff -> 45 33 e4 e9 ff 00 00 00, hash 2106e101 -> d84b0b2a); IronShield patch at file offset 0x12075a0 (48 83 ec -> 33 c0 c3, hash d84b0b2a -> 103182c9) targeting the IM_IronShield UTF-16 string reference stub; GameInfo getter/MonsterInitialize/MonsterAiStart unique at RVA 0x692a4d0/0x67dd910/0x67ccbe0; player class getter at RVA 0x90c9775; UE4SS StaticConstructObject unique at RVA 0x14c4fe0 / file offset 0x14c45e0.",
+        "2026-12-21 static: GameInfo property record RVA 0xbe676f0 name=GameInfo repNotify=OnRep_GameInfo flags=0x20080100000020 offset=0x700 (same record layout as 0.18.162.11076).",
+        "2026-12-21 runtime: UE4SS 1196 (UE4SS.dll SHA256 e1fb9a7e1d868afef6a091c2012e711c3ec47f05d100ba37f9631a4f75f31df2) with 163 signature scripts FName_Constructor/GNatives/GUObjectHashTables; FName constructor verified at 0x7ff606ef2fb0; TrainingCamp v3 loaded; runtime data built 2467 items; launcher install/check/start reached host Arena_Crypt_Vault_P room_ready (class=Fighter, hp=104.0, gameinfo=1), Id_Monster_SkeletonWarlord_Elite reached ready (hp=2222.0), launcher stop returned idle ready=true."
+      ],
+      "limits": [
+        "Patch offsets and native RVAs were statically relocated and signature-verified on 0.18.163.11282; future hotfixes still require revalidation.",
+        "gameInfoFieldOffset 0x700 was statically verified from the GameInfo property record at RVA 0xbe676f0; runtime death-chain behavior remains unverified.",
+        "Scanner mapping, catalog and runtime path manifest were regenerated for 0.18.163.11282; behavior beyond the recorded runtime checks remains unverified.",
+        "The 0.18.163 engine rejects LoadAsset for Id_Item_RoyalCross_5001 and Id_Item_SlayersLongsword_5001 (returns an invalid UObject wrapper with address 0); both are excluded from runtime_paths.lua, leaving 2467 item paths while the raw scanner catalog keeps 2469.",
+        "Room-spawned monsters keep Spawn Transform at zero on 0.18.163; world.lua records the actual transform after spawn so Warlord navigation and the original AI anchor match. Other native boss and combat mechanics were not re-verified."
+      ]
+    },
+    {
+      "id": "dad-0.18.163.11282-103182c9",
+      "status": "supported",
+      "gameVersion": "0.18.163.11282",
+      "gameExeSha256": "103182c9894d276b0a2febf0ebd4fa61561bfccb69ad66d3965e44ccbeaa5df7",
+      "gameExeBytes": 275902952,
+      "catalogBuild": "0.18.163.11282",
+      "catalogProfile": "0.18.163.11282",
+      "uiCatalogBuild": "0.18.163.11282",
+      "uiCatalogProfile": "0.18.163.11282",
+      "steamAppId": "2016590",
+      "engine": "UE5.8",
+      "ue4ss": {
+        "package": "UE4SS_v3.0.1-1196-g236adf26.zip",
+        "git": "1ceefac8",
+        "staticConstructObjectSignature": "33 c0 c3 cc cc cc cc cc cc cc cc cc cc cc cc cc b8 00 00 00 20 c3 cc cc",
+        "staticConstructObjectMatchRva": "0x14c4fe0",
+        "staticConstructObjectMatchFileOffset": "0x14c45e0",
+        "staticConstructObjectUniquePatternBytes": 24,
+        "source": "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS.dll"
+      },
+      "compatibility": "Static patch chain 0.18.163.11282 source 2106e101 -> training d84b0b2a -> IronShield 103182c9. Native RVAs and UE4SS signature relocated statically; scanner mapping and catalog regenerated; final profile runtime verification recorded in verified.",
+      "runtimeVariant": "final-noac-output",
+      "integrityFiles": [
+        {
+          "path": "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS_Signatures/StaticConstructObject.lua",
+          "bytes": 174,
+          "sha256": "a295dce50e9351da18da1c07b3a222a5e703066e9ba21581b00cb565a6ec83bd"
+        }
+      ],
+      "native": {
+        "gameInfoGetterRva": "0x692a4d0",
+        "gameInfoGetterBytes": "48 8d 81 90 01 00 00 c3",
+        "gameInfoFieldOffset": "0x700",
+        "monsterInitializeRva": "0x67dd910",
+        "monsterAiStartRva": "0x67ccbe0",
+        "playerClassGetterRva": "0x90c9775",
+        "spatialAudioGroupRva": "0xa58e0e0",
+        "spatialAudioMatchRva": "0xa58e110",
+        "spatialAudioResolveRva": "0xa5a0ec0"
+      },
+      "verified": [
+        "2026-12-21 static: patch chain 2106e101 -> d84b0b2a -> 103182c9; UE4SS signature file regenerated hash a295dce5 (174 bytes); native table points at 0x692a4d0/0x67dd910/0x67ccbe0/0x90c9775; UE4SS StaticConstructObject RVA 0x14c4fe0 / file 0x14c45e0.",
+        "2026-12-21 static: GameInfo property record RVA 0xbe676f0 name=GameInfo repNotify=OnRep_GameInfo flags=0x20080100000020 offset=0x700.",
+        "2026-12-21 runtime: final profile startup/install/check passed; TrainingCamp v3 loaded; runtime data built 2467 items; host Arena_Crypt_Vault_P room_ready (class=Fighter, hp=104.0, gameinfo=1), boss-monster Id_Monster_SkeletonWarlord_Elite ready (hp=2222.0), launcher stop returned idle ready=true.",
+        "2026-12-21 runtime: UE4SS 1196 (E1FB9A7E...) + 163 signature scripts verified FName constructor and loaded TrainingCamp; 0.18.163 LoadAsset rejects Id_Item_RoyalCross_5001 and Id_Item_SlayersLongsword_5001, so runtime_paths.lua excludes both (2467 item paths)."
+      ],
+      "limits": [
+        "Raw scanner catalog retains 2469 items; the two unavailable item assets are omitted from the runtime path manifest because engine LoadAsset returns an invalid wrapper.",
+        "Patch offsets, native RVAs and GameInfo field match the static profile; full combat, death/drop chains and all other native mechanics remain unverified beyond the recorded runtime checks."
+      ]
+    }
+  ]
+}

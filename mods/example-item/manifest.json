@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "example-item",
+  "name": "示例：物品/装备",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "main.lua",
+  "enabled": true,
+  "gameVersion": "*",
+  "dependencies": [],
+  "assets": "assets",
+  "description": "声明式模板：登记断誓圣剑武器记录（别名 Id_Item_CA001XXXXXX_8001），无运行时逻辑。",
+  "author": "DarkerLab"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "example-cooking",
+  "name": "示例：烹饪",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "main.lua",
+  "enabled": true,
+  "gameVersion": "*",
+  "dependencies": [],
+  "assets": "assets",
+  "description": "声明式模板：登记幸运煎饼与一条烹饪配方元数据，不含自动制作或扣料。",
+  "author": "DarkerLab"
+}

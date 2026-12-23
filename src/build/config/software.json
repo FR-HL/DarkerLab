@@ -1,0 +1,168 @@
+{
+  "version": "0.6.8",
+  "productName": "冒险者营地",
+  "scanner": {
+    "schema": 1,
+    "engine": "GAME_UE5_8",
+    "mappings": "src/build/output/scanner/mappings/0.18.163.11282.usmap",
+    "mappingSha256": "d8dac7c03e254a76dd882efe43364ac06ca477fddccd62ab3923cd7d1e63ebce",
+    "dependencyManifest": "src/build/config/scanner-dependencies.json",
+    "runtimeVersion": "10.0.15",
+    "executable": "src/build/output/scanner/dotnet/dotnet.exe",
+    "assembly": "src/build/output/scanner/DarkerLabScanner.dll"
+  },
+  "media": {
+    "monsterPortraits": "src/app/launcher/assets/monsters.zip",
+    "monsterThumbnails": "src/build/output/monster-thumbnails"
+  },
+  "toolchain": {
+    "qt": {
+      "version": "6.8.3",
+      "architecture": "msvc2022_64",
+      "coreSha256": "0cc62e841959fb8f6d366ea116c6f6bbc273e30f0ef90d8aa2e4adeb81fd63f8",
+      "rootEnvironmentVariables": [
+        "QT_ROOT",
+        "QT6_ROOT"
+      ],
+      "cacheRoot": "src/build/cache/qt"
+    },
+    "visualStudio": "2022 Build Tools x64"
+  },
+  "components": {
+    "gui": {
+      "version": "107",
+      "dll": "gui.dll"
+    },
+    "core": {
+      "version": "1",
+      "dll": "training_core.dll"
+    }
+  },
+  "startup": {
+    "root": [
+      "runtime/offline/data.zip",
+      "src/mod/adapt/game.json",
+      "src/mod/adapt/profile.json",
+      "src/mod/adapt/loadouts.json",
+      "src/build/config/software.json",
+      "src/build/config/scanner-dependencies.json",
+      "src/build/output/scanner/dotnet/dotnet.exe",
+      "src/build/output/scanner/dotnet/host/fxr/10.0.15/hostfxr.dll",
+      "src/build/output/scanner/dotnet/shared/Microsoft.NETCore.App/10.0.15/System.Private.CoreLib.dll",
+      "src/build/output/scanner/DarkerLabScanner.dll",
+      "src/build/output/scanner/mappings/0.18.163.11282.usmap",
+      "src/build/output/native/gui.dll",
+      "src/build/output/native/training_core.dll",
+      "src/build/output/network-policy/network_policy.exe"
+    ],
+    "game": [
+      "DungeonCrawler/Binaries/Win64/dwmapi.dll",
+      "DungeonCrawler/Binaries/Win64/dwmapi_orig.dll",
+      "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS.dll",
+      "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS-settings.ini",
+      "DungeonCrawler/Binaries/Win64/ue4ss/Mods/mods.txt",
+      "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/main.lua",
+      "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/runtime.lua",
+      "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/build_profile.lua",
+      "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS_Signatures/StaticConstructObject.lua",
+      "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS_Signatures/FName_Constructor.lua",
+      "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS_Signatures/GNatives.lua",
+      "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS_Signatures/GUObjectHashTables.lua",
+      "steam_appid.txt",
+      "DungeonCrawler/Binaries/Win64/steam_appid.txt"
+    ],
+    "buildAddedFiles": [],
+    "installGeneratedFiles": [
+      "DungeonCrawler/Binaries/Win64/dwmapi_orig.dll"
+    ]
+  },
+  "files": [
+    "DungeonCrawler/Binaries/Win64/dwmapi.dll",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/abilities.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/core.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/encounter.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/main.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/mods.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/monster.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/native_druid_lifecycle.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/native_loadout.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/native_shape_memory.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/panel.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/panel_recovery.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/panel_runtime.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/panel_view.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/player_character.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/player_inventory.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/runtime.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/runtime_data.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/runtime_discovery.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/runtime_paths.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/scheduler.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/world.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/mods.txt",
+    "DungeonCrawler/Binaries/Win64/ue4ss/Mods/shared/UEHelpers/UEHelpers.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS-settings.ini",
+    "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS.dll",
+    "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS_Signatures/FName_Constructor.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS_Signatures/GNatives.lua",
+    "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS_Signatures/GUObjectHashTables.lua",
+    "runtime/VC_redist.x64.exe",
+    "runtime/offline/data.zip",
+    "src/mod/adapt/game.json",
+    "src/build/config/software.json",
+    "src/build/config/scanner-dependencies.json",
+    "src/mod/adapt/profile.json",
+    "src/mod/adapt/loadouts.json",
+    "src/mod/adapt/profile.lua",
+    "src/mod/adapt/maps.lua",
+    "src/mod/adapt/maps.json",
+    "src/mod/adapt/protocol.lua",
+    "src/mod/lua/core/runtime.lua",
+    "src/mod/lua/core/scheduler.lua",
+    "src/mod/lua/core/mods.lua",
+    "src/mod/lua/core/native_shape_memory.lua",
+    "src/mod/lua/core/native_druid_lifecycle.lua",
+    "src/mod/lua/solo/main.lua",
+    "src/mod/lua/solo/bridge.lua",
+    "src/mod/lua/solo/class_pve.lua",
+    "src/mod/lua/solo/inventory.lua",
+    "src/mod/lua/solo/persistence.lua",
+    "src/mod/lua/solo/session.lua",
+    "src/mod/lua/solo/enter.lua",
+    "src/mod/lua/solo/dungeon.lua",
+    "src/mod/lua/solo/hall.lua",
+    "src/mod/lua/solo/layout.lua",
+    "src/mod/lua/solo/map_picker.lua",
+    "src/mod/lua/solo/lobby_ui.lua",
+    "src/mod/lua/solo/mod_assets.lua",
+    "src/mod/lua/solo/monsters.lua",
+    "src/mod/lua/solo/banshee_encounter.lua",
+    "src/mod/lua/solo/lich_encounter.lua",
+    "src/mod/lua/solo/skill_buff.lua",
+    "src/mod/lua/solo/warlord_crystals.lua",
+    "src/build/output/native/gui.dll",
+    "src/build/output/native/training_core.dll",
+    "src/build/output/network-policy/network_policy.exe"
+  ],
+  "generatedFiles": [
+    {
+      "path": "DungeonCrawler/Binaries/Win64/ue4ss/UE4SS_Signatures/StaticConstructObject.lua",
+      "generator": "profile-static-construct-object-signature"
+    },
+    {
+      "path": "steam_appid.txt",
+      "generator": "profile-steam-app-id"
+    },
+    {
+      "path": "DungeonCrawler/Binaries/Win64/steam_appid.txt",
+      "generator": "profile-steam-app-id"
+    },
+    {
+      "path": "DungeonCrawler/Binaries/Win64/ue4ss/Mods/TrainingCamp/scripts/build_profile.lua",
+      "generator": "build-profile"
+    }
+  ],
+  "directories": [
+    "src/build/output/scanner"
+  ]
+}

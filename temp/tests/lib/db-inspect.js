@@ -1,0 +1,12 @@
+const { DatabaseSync } = require('node:sqlite');
+const path = process.argv[2];
+const db = new DatabaseSync(path, { readOnly: true, timeout: 5000 });
+const out = {};
+out.characters = db.prepare('SELECT id, name, class_id FROM characters ORDER BY id').all();
+out.progress = db.prepare('SELECT character_id, level, experience, data FROM character_progress ORDER BY character_id').all();
+out.containers = db.prepare("SELECT c.id, c.character_id, c.kind, COUNT(i.id) AS item_rows, COALESCE(SUM(i.quantity),0) AS total_qty FROM containers c LEFT JOIN items i ON i.container_id=c.id GROUP BY c.id ORDER BY c.id").all();
+out.items = db.prepare("SELECT c.kind AS container_kind, i.item_id, i.quantity, i.slot FROM items i JOIN containers c ON c.id=i.container_id ORDER BY c.kind, i.slot, i.item_id").all();
+out.runSummary = db.prepare('SELECT result, COUNT(*) AS count FROM runs GROUP BY result ORDER BY result').all();
+out.runs = db.prepare('SELECT run_id, character_id, map_id, result, item_value, adventure_points, experience FROM runs ORDER BY id').all();
+out.modData = db.prepare('SELECT namespace, key, value FROM mod_data ORDER BY namespace, key').all();
+console.log(JSON.stringify(out));

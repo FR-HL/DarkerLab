@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "example-highroller-loot",
+  "name": "示例：豪客与掉落",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "main.lua",
+  "enabled": true,
+  "gameVersion": "*",
+  "dependencies": [],
+  "assets": "assets",
+  "description": "声明式模板：登记鎏金鹿首与豪客遗物/入场徽章元数据，不含自动消耗或结算。",
+  "author": "DarkerLab"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "example-goblin-camp",
+  "name": "示例：哥布林营地与祭坛",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "main.lua",
+  "enabled": true,
+  "gameVersion": "*",
+  "dependencies": [],
+  "assets": "assets",
+  "description": "声明式模板：登记勇气之戒与哥布林洞穴营地/祭坛元数据，不含自动供奉或刷怪。",
+  "author": "DarkerLab"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "example-quest",
+  "name": "示例：任务",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "main.lua",
+  "enabled": true,
+  "gameVersion": "*",
+  "dependencies": [],
+  "assets": "assets",
+  "description": "声明式模板：登记深处秘藏任务、目标与奖励元数据，不含自动领取或发放。",
+  "author": "DarkerLab"
+}

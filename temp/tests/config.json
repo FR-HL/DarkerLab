@@ -1,0 +1,19 @@
+{
+  "launcherExe": "",
+  "sourceGame": "",
+  "targetGame": "",
+  "dataRoot": "",
+  "artifactRoot": "src/build/tmp/feature-tests",
+  "resolutions": {
+    "width": 1280,
+    "height": 720
+  },
+  "timeouts": {
+    "login": 150,
+    "dungeon": 110,
+    "extract": 100,
+    "command": 150,
+    "idle": 330,
+    "stop": 180
+  }
+}
